@@ -1,0 +1,10 @@
+const razorpay = require('razorpay')
+require('dotenv').config();
+
+exports.createRazorpayInstance = () =>{
+    return new razorpay({
+        key_id : process.env.RAZORPY_KEY_ID,
+        key_secret: process.env.RAZORPAY_SECRET_KEY,
+    })
+}
+
